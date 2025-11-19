@@ -1,0 +1,32 @@
+# 编译输出和依赖
+/client/node_modules
+/client/dist
+/dist
+coverage
+stats.html
+file_cache
+
+# 测试文件和配置
+test/data/
+.config
+
+# 组件和类型定义文件
+components.d.ts
+auto-imports.d.ts
+
+# IDEs and editors
+
+*.iml
+*.ipr
+*.iws
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+*.sublime-workspace
+
+# OS
+
+.DS_Store
+Thumbs.db
